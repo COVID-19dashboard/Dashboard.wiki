@@ -1,0 +1,1 @@
+Today we did step 1 of our Criteria C/D for Assignment 3 which was to create an Organization 
